@@ -24,8 +24,8 @@ const LICENSES = {
     title: "Form 20 — Retail Drug License Verification",
     rows: [
       ["Pharmacy Name", "Arogya Care Medical Store"],
-      ["License Number", "RLF20UP2026009182"],
-      ["License Holder", "Mrs. Ananya Verma"],
+      ["License Number", "RLF20UP000000"],
+      ["License Holder", "Mrs. Vikash"],
       ["Issuing Authority", "UP FSDA — Regional Licensing Authority"],
       ["Validity", "01 Apr 2026 to 31 Mar 2031 (Active)"],
       ["Scope", "Retail sale of non-Schedule C/C(1) allopathic drugs"]
@@ -36,7 +36,7 @@ const LICENSES = {
     rows: [
       ["Pharmacy Name", "Arogya Care Medical Store"],
       ["License Number", "RLF21UP2026009183"],
-      ["License Holder", "Mrs. Ananya Verma"],
+      ["License Holder", "Mrs. Vikash"],
       ["Issuing Authority", "UP FSDA — Regional Licensing Authority"],
       ["Validity", "01 Apr 2026 to 31 Mar 2031 (Active)"],
       ["Scope", "Biologicals, Insulin & Cold-Chain (2°C–8°C verified)"]
