@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arogya Care Medical Store — Licensed Pharmacy & Live Medicine Stock (Demo)</title>
+  <meta name="description" content="Demo model of a modern, high-trust retail pharmacy portal with verified drug licenses, registered pharmacists, live medicine stock lookup, and WhatsApp enquiry." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Demo Banner -->
+  <div class="demo-ribbon" role="note">
+    <div class="container demo-ribbon__inner">
+      <span><strong>Model Design Demo:</strong> Sample pharmacy data shown for preview. Built with clean, responsive UI/UX.</span>
+      <a href="#contact" class="demo-ribbon__link">Customize for your store →</a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Arogya Care Medical Store Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+            <path d="M12 8v8M8 12h8"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Arogya Care</strong>
+          <small>Medical Store &amp; Pharmacy</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link is-active">Home</a>
+        <a href="#medicines" class="nav-link">Medicines</a>
+        <a href="#licenses" class="nav-link">Licenses</a>
+        <a href="#pharmacists" class="nav-link">Pharmacists</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://wa.me/919876543210?text=Hello%20Arogya%20Care%20Medical%20Store%2C%20I%20would%20like%20to%20enquire%20about%20a%20medicine." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm nav-cta">
+          WhatsApp Order
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge pill-badge--green">
+            <span class="dot-live" aria-hidden="true"></span>
+            Licensed Retail Pharmacy • Form 20 &amp; 21 Verified
+          </div>
+          <h1>Trusted Pharmacy Care &amp; Live Medicine Availability</h1>
+          <p class="hero-lead">
+            Verify our Drugs &amp; Cosmetics licenses, check registered pharmacists on duty, and search real-time medicine stock &amp; MRP before visiting the store.
+          </p>
+
+          <!-- Instant Hero Search -->
+          <form class="hero-search" id="heroSearchForm" role="search" aria-label="Quick medicine search">
+            <label for="heroSearchInput" class="sr-only">Search medicine name or salt</label>
+            <input
+              type="search"
+              id="heroSearchInput"
+              placeholder="Search medicine or salt (e.g. Dolo 650, Pan-D, Azithromycin)..."
+              autocomplete="off"
+            />
+            <button type="submit" class="btn btn-primary">Search Stock</button>
+          </form>
+
+          <div class="hero-actions">
+            <a href="#licenses" class="btn btn-outline">View License Details</a>
+            <a href="tel:+919876543210" class="btn btn-ghost">Call: +91 98765 43210</a>
+          </div>
+
+          <p class="meta-timestamp">
+            Stock &amp; regulatory info synced: <time datetime="2026-12-29T17:45">29 Dec 2026, 05:45 PM</time>
+          </p>
+        </div>
+
+        <!-- Floating Store Summary Card -->
+        <aside class="hero-card" aria-label="Store Verification Summary">
+          <div class="hero-card__accent"></div>
+          <div class="hero-card__body">
+            <div class="hero-card__head">
+              <div class="store-emblem" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="4"/>
+                  <path d="M12 8v8M8 12h8"/>
+                </svg>
+              </div>
+              <div>
+                <h2>Arogya Care Medical Store</h2>
+                <span class="status-pill status-pill--open">Open Today • 8:00 AM – 10:00 PM</span>
+              </div>
+            </div>
+
+            <dl class="fact-list">
+              <div class="fact-item">
+                <dt>Primary License No.</dt>
+                <dd>RLF20UP2026009182</dd>
+              </div>
+              <div class="fact-item">
+                <dt>License Validity</dt>
+                <dd class="text-green">Valid until 31 Mar 2031</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Pharmacists on Duty</dt>
+                <dd>2 Registered Pharmacists</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Live Tracked Items</dt>
+                <dd>18 Sample SKUs (Demo)</dd>
+              </div>
+            </dl>
+
+            <div class="hero-card__footer">
+              <a href="#medicines" class="btn btn-primary btn-block">Browse Live Stock</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust Highlights Strip -->
+    <section class="trust-strip" aria-label="Pharmacy Highlights">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✓</span>
+          <div>
+            <h3>100% Genuine Stock</h3>
+            <p>Batch-verified medicines sourced directly from authorized distributors.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">Rx</span>
+          <div>
+            <h3>Qualified Pharmacists</h3>
+            <p>Dispensing supervised by State Pharmacy Council registered staff.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">₹</span>
+          <div>
+            <h3>Transparent MRP</h3>
+            <p>Check availability and printed MRP online without hidden charges.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">💬</span>
+          <div>
+            <h3>Instant WhatsApp Desk</h3>
+            <p>Confirm stock or share a prescription before stepping out.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Medicine Stock Section -->
+    <section class="section section--tinted" id="medicines">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="section-eyebrow">Live Inventory Lookup</span>
+            <h2>Medicine Stock &amp; MRP Checker</h2>
+            <p class="section-sub">Search by medicine brand or salt composition. Note: Prescription medicines are dispensed only against a valid doctor's prescription.</p>
+          </div>
+          <div class="stock-summary-chip" id="resultCountChip">Showing 18 of 18 medicines</div>
+        </div>
+
+        <!-- Aligned Filter Toolbar -->
+        <div class="filter-bar" role="region" aria-label="Filter medicines">
+          <div class="filter-field filter-field--search">
+            <label for="medSearch" class="sr-only">Search medicine</label>
+            <input type="search" id="medSearch" placeholder="Search medicine name or salt (e.g. Paracetamol, Pantoprazole)..." autocomplete="off" />
+          </div>
+
+          <div class="filter-field">
+            <label for="medAvailability" class="sr-only">Availability</label>
+            <select id="medAvailability" class="custom-select">
+              <option value="all">Availability: All</option>
+              <option value="in_stock">In Stock</option>
+              <option value="limited">Limited Stock</option>
+              <option value="out_of_stock">Out of Stock</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="medCategory" class="sr-only">Category</label>
+            <select id="medCategory" class="custom-select">
+              <option value="all">Category: All</option>
+              <option value="Tablets & Capsules">Tablets &amp; Capsules</option>
+              <option value="Syrups & Suspensions">Syrups &amp; Suspensions</option>
+              <option value="Injections & Drops">Injections &amp; Drops</option>
+              <option value="Surgical & Wellness">Surgical &amp; Wellness</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="medSort" class="sr-only">Sort by</label>
+            <select id="medSort" class="custom-select">
+              <option value="name_asc">Sort: Name (A–Z)</option>
+              <option value="mrp_asc">MRP: Low to High</option>
+              <option value="mrp_desc">MRP: High to Low</option>
+              <option value="qty_desc">Quantity: High to Low</option>
+            </select>
+          </div>
+
+          <button type="button" id="resetFiltersBtn" class="btn btn-ghost btn-sm">Reset</button>
+        </div>
+
+        <!-- Clean Public Stock Table (No Purchase Rate exposed) -->
+        <div class="table-card">
+          <div class="table-responsive">
+            <table class="med-table">
+              <thead>
+                <tr>
+                  <th scope="col">Medicine &amp; Composition</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">Availability</th>
+                  <th scope="col" class="num">Qty</th>
+                  <th scope="col" class="num">MRP (₹)</th>
+                  <th scope="col" class="action-col">Action</th>
+                </tr>
+              </thead>
+              <tbody id="medTableBody">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+          <div class="empty-state" id="medEmptyState" hidden>
+            <p>No medicines matched your search or filter criteria.</p>
+            <button type="button" class="btn btn-outline btn-sm" id="emptyResetBtn">Clear all filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pharmacy License Details -->
+    <section class="section" id="licenses">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Regulatory Transparency</span>
+          <h2>Pharmacy License Details</h2>
+          <p class="section-sub">Licensed under the Drugs and Cosmetics Act, 1940 &amp; Rules, 1945 for retail sale of allopathic medicines.</p>
+        </div>
+
+        <div class="cards-grid cards-grid--2">
+          <article class="info-card">
+            <div class="info-card__top">
+              <div>
+                <span class="card-kicker">Form 20 • Retail Drug License</span>
+                <h3>Primary Retail License</h3>
+              </div>
+              <span class="badge badge--green">Valid until 31 Mar 2031</span>
+            </div>
+            <dl class="kv-grid">
+              <div><dt>Pharmacy Name</dt><dd>Arogya Care Medical Store</dd></div>
+              <div><dt>License Number</dt><dd><code>RLF20UP2026009182</code></dd></div>
+              <div><dt>License Holder</dt><dd>Mrs. Ananya Verma</dd></div>
+              <div><dt>Issuing Authority</dt><dd>UP FSDA — Regional Licensing Authority</dd></div>
+              <div><dt>Issue Date</dt><dd>01 Apr 2026</dd></div>
+              <div><dt>Expiry Date</dt><dd>31 Mar 2031</dd></div>
+              <div class="kv-span-2"><dt>Licensed Premises</dt><dd>Ground Floor, Near City Care Hospital, Civil Lines, Gorakhpur, UP – 273001</dd></div>
+            </dl>
+            <div class="info-card__actions">
+              <button type="button" class="btn btn-outline btn-sm" data-license="form20">View Verification Summary</button>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card__top">
+              <div>
+                <span class="card-kicker">Form 21 • Schedule C &amp; C(1)</span>
+                <h3>Biologicals &amp; Cold-Chain License</h3>
+              </div>
+              <span class="badge badge--green">Valid until 31 Mar 2031</span>
+            </div>
+            <dl class="kv-grid">
+              <div><dt>Pharmacy Name</dt><dd>Arogya Care Medical Store</dd></div>
+              <div><dt>License Number</dt><dd><code>RLF21UP2026009183</code></dd></div>
+              <div><dt>License Holder</dt><dd>Mrs. Ananya Verma</dd></div>
+              <div><dt>Issuing Authority</dt><dd>UP FSDA — Regional Licensing Authority</dd></div>
+              <div><dt>Issue Date</dt><dd>01 Apr 2026</dd></div>
+              <div><dt>Expiry Date</dt><dd>31 Mar 2031</dd></div>
+              <div class="kv-span-2"><dt>Storage Compliance</dt><dd>2°C–8°C Cold-Chain Refrigerator Verified for Insulin, Vaccines &amp; Sera</dd></div>
+            </dl>
+            <div class="info-card__actions">
+              <button type="button" class="btn btn-outline btn-sm" data-license="form21">View Verification Summary</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registered Pharmacists -->
+    <section class="section section--tinted" id="pharmacists">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Qualified Supervision</span>
+          <h2>Registered Pharmacists on Duty</h2>
+          <p class="section-sub">All prescription medicines are verified and dispensed under the direct supervision of registered pharmacists.</p>
+        </div>
+
+        <div class="cards-grid cards-grid--2">
+          <article class="pharmacist-card">
+            <div class="pharmacist-card__head">
+              <div class="avatar-circle" aria-hidden="true">RS</div>
+              <div>
+                <div class="pharmacist-name-row">
+                  <h3>Mr. Rahul Sharma</h3>
+                  <span class="badge badge--green">On Duty • Morning</span>
+                </div>
+                <p class="pharmacist-qual">B.Pharm (Bachelor of Pharmacy)</p>
+              </div>
+            </div>
+            <dl class="kv-grid">
+              <div><dt>Registration No.</dt><dd><code>REG/180419/0045120</code></dd></div>
+              <div><dt>Council</dt><dd>Uttar Pradesh Pharmacy Council</dd></div>
+              <div><dt>Shift Timing</dt><dd>8:00 AM – 3:00 PM</dd></div>
+              <div><dt>Verified On</dt><dd>15 Dec 2026</dd></div>
+            </dl>
+          </article>
+
+          <article class="pharmacist-card">
+            <div class="pharmacist-card__head">
+              <div class="avatar-circle avatar-circle--green" aria-hidden="true">PM</div>
+              <div>
+                <div class="pharmacist-name-row">
+                  <h3>Ms. Priya Mishra</h3>
+                  <span class="badge badge--green">On Duty • Evening</span>
+                </div>
+                <p class="pharmacist-qual">D.Pharm (Diploma in Pharmacy)</p>
+              </div>
+            </div>
+            <dl class="kv-grid">
+              <div><dt>Registration No.</dt><dd><code>REG/220915/0061984</code></dd></div>
+              <div><dt>Council</dt><dd>Uttar Pradesh Pharmacy Council</dd></div>
+              <div><dt>Shift Timing</dt><dd>3:00 PM – 10:00 PM</dd></div>
+              <div><dt>Verified On</dt><dd>15 Dec 2026</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact, Hours & Quick Enquiry -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Visit or Reach Out</span>
+          <h2>Contact, Hours &amp; Quick Enquiry</h2>
+          <p class="section-sub">Call, message on WhatsApp, or send a quick enquiry to confirm medicine availability before visiting.</p>
+        </div>
+
+        <div class="cards-grid cards-grid--2">
+          <!-- Left Card: Address, Hours & Direct Actions -->
+          <article class="info-card contact-card">
+            <h3>Store Location &amp; Timings</h3>
+            <dl class="contact-list">
+              <div>
+                <dt>Address</dt>
+                <dd>Ground Floor, Near City Care Hospital, Civil Lines, Gorakhpur, Uttar Pradesh – 273001</dd>
+              </div>
+              <div>
+                <dt>Business Hours</dt>
+                <dd>
+                  Monday – Saturday: <strong>8:00 AM – 10:00 PM</strong><br />
+                  Sunday: <strong>9:00 AM – 2:00 PM</strong>
+                </dd>
+              </div>
+              <div>
+                <dt>Phone &amp; WhatsApp</dt>
+                <dd>+91 98765 43210 &nbsp;|&nbsp; care@arogyacare-demo.in</dd>
+              </div>
+            </dl>
+
+            <div class="contact-actions">
+              <a href="tel:+919876543210" class="btn btn-primary">Call Store</a>
+              <a href="https://wa.me/919876543210?text=Hello%20Arogya%20Care%20Medical%20Store%2C%20I%20want%20to%20check%20medicine%20availability." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Us</a>
+              <a href="https://maps.google.com/?q=Civil+Lines+Gorakhpur" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Get Directions</a>
+            </div>
+          </article>
+
+          <!-- Right Card: Quick Enquiry Form -->
+          <article class="info-card">
+            <h3>Quick Medicine Enquiry</h3>
+            <p class="form-hint">Need to check a specific brand or upload a prescription query? Send a quick message.</p>
+            <form id="enquiryForm" class="enquiry-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="enqName">Your Name</label>
+                  <input type="text" id="enqName" required placeholder="e.g. Rajesh Kumar" />
+                </div>
+                <div class="form-group">
+                  <label for="enqPhone">Mobile Number</label>
+                  <input type="tel" id="enqPhone" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 98765 43210" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="enqMessage">Medicine Name / Enquiry</label>
+                <textarea id="enqMessage" rows="3" required placeholder="e.g. Need 2 strips of Telma 40 and 1 bottle of Benadryl..."></textarea>
+              </div>
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary">Send Enquiry</button>
+                <span class="form-status" id="enquiryStatus" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Navy Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Arogya Care Medical Store</div>
+          <p class="footer-desc">
+            A model retail pharmacy portal demonstrating transparent drug licensing, registered pharmacist verification, and live medicine stock lookup.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#medicines">Medicine Stock</a></li>
+            <li><a href="#licenses">License Details</a></li>
+            <li><a href="#pharmacists">Pharmacists</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Compliance</h4>
+          <ul>
+            <li>Form 20: RLF20UP2026009182</li>
+            <li>Form 21: RLF21UP2026009183</li>
+            <li>Valid Until: 31 Mar 2031</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Store Address</h4>
+          <p class="footer-address">
+            Ground Floor, Near City Care Hospital,<br />
+            Civil Lines, Gorakhpur,<br />
+            Uttar Pradesh – 273001
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-notice">
+        <strong>Regulatory Notice:</strong> Schedule H, H1, and X medicines are dispensed strictly against a valid prescription from a registered medical practitioner. All data shown in this demo is sample placeholder data.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Arogya Care Medical Store (Demo Model)</span>
+        <span>Last Updated: 29 Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Accessible Modal Dialog -->
+  <dialog id="detailDialog" class="modal-dialog" aria-labelledby="dialogTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="dialogTitle">Details</h3>
+        <button type="button" class="modal-close" id="dialogCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="dialogBody" class="modal-body"></div>
+      <div class="modal-foot" id="dialogFoot"></div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
